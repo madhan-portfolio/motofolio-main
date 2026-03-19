@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 2%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 6%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 18 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 348 100% 47%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 215 15% 18%;
+    --muted-foreground: 213 27% 62%;
+
+    --accent: 18 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 14%;
+    --input: 0 0% 14%;
+    --ring: 18 100% 50%;
+
+    --radius: 0.75rem;
+
+    --glow-primary: 0deg 0% 0% / 0;
+    --neon-orange: 18 100% 50%;
+    --neon-red: 348 100% 47%;
+    --slate-text: 213 27% 62%;
+
+    --sidebar-background: 0 0% 4%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 18 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 14%;
+    --sidebar-ring: 18 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    overflow-x: hidden;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: hsl(0 0% 2%);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(18 100% 50%);
+    border-radius: 2px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Orbitron', sans-serif;
+  }
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .text-glow-primary {
+    text-shadow: 0 0 20px hsl(18 100% 50% / 0.6), 0 0 40px hsl(18 100% 50% / 0.3);
+  }
+
+  .text-glow-red {
+    text-shadow: 0 0 20px hsl(348 100% 47% / 0.6), 0 0 40px hsl(348 100% 47% / 0.3);
+  }
+
+  .box-glow-primary {
+    box-shadow: 0 0 15px hsl(18 100% 50% / 0.2), 0 0 30px hsl(18 100% 50% / 0.1);
+  }
+
+  .box-glow-primary-intense {
+    box-shadow: 0 0 20px hsl(18 100% 50% / 0.4), 0 0 40px hsl(18 100% 50% / 0.2);
+  }
+
+  .border-glow {
+    border-color: hsl(18 100% 50% / 0.4);
+  }
+
+  .glass-card {
+    background: hsl(0 0% 6% / 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(18 100% 50% / 0.15);
+  }
+
+  .glass-card-hover:hover {
+    border-color: hsl(18 100% 50% / 0.5);
+    box-shadow: 0 0 30px hsl(18 100% 50% / 0.15);
+  }
+
+  .road-glow {
+    box-shadow: 0 0 10px hsl(18 100% 50% / 0.6), 0 0 20px hsl(18 100% 50% / 0.3), 0 0 40px hsl(18 100% 50% / 0.15);
+  }
+}
